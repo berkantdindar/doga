@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import stork from "./assets/stork-ai.png";
 import music from "./assets/doga.mp3";
 
-const TARGET = new Date("2026-11-18T09:00:00");
+const TARGET = new Date("2027-11-18T09:00:00");
 
 function getTimeLeft() {
   const diff = TARGET - Date.now();
@@ -723,7 +723,7 @@ export default function App() {
               textAlign: "center",
             }}
           >
-            18 · 11 · 2026 · Tahmini Doğum Tarihi
+            18 · 11 · 2027 · Tahmini Doğum Tarihi
           </div>
 
           <div
